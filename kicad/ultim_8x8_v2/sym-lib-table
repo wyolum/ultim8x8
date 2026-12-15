@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ultim8x8-rescue") (type "Legacy") (uri "${KIPRJMOD}/ultim8x8-rescue.lib") (options "") (descr ""))
+	(lib (name "ultim8x8_sym") (type "Legacy") (uri "${KIPRJMOD}/ultim8x8_libs/ultim8x8_sym.lib") (options "") (descr ""))
+)
